@@ -200,12 +200,14 @@ function onAux(name) {
 }
 
 // ---------- HOME
+const HOME_SECTIONS = ["tech", "ai", "stocks", "politics", "world", "science", "health", "sports", "crypto", "entertainment", "prediction"];
+
 function renderHome() {
   view.innerHTML = `
     <div class="ticker"><b>LIVE</b><div class="tk-wrap"><div class="tk" id="tk"></div></div></div>
     <div id="lead"></div>
     <div class="home-grid">
-      <div class="blocks">${CATS.map((c) => `<section class="block" data-cat="${c.id}" style="--h:${c.hue}">
+      <div class="blocks">${HOME_SECTIONS.map((id) => CAT[id]).map((c) => `<section class="block" data-cat="${c.id}" style="--h:${c.hue}">
         <header><h2><a href="#/${c.id}">${esc(c.label)}</a></h2><a class="more" href="#/${c.id === "stocks" ? "stocks/usa" : c.id}">View all →</a></header>
         <ul class="rows" id="blk-${c.id}"></ul></section>`).join("")}</div>
       <aside class="side">
