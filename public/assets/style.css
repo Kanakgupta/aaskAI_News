@@ -52,7 +52,7 @@ main{padding-block:22px 60px;min-height:70vh;outline:none}
 .blocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .side{display:grid;gap:18px;position:sticky;top:76px}
 .card,.block{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px;box-shadow:var(--sh)}
-.block{border-top:3px solid hsl(var(--h) 60% 42%)}
+.block{background:none;border:0;border-top:3px solid hsl(var(--h) 60% 42%);border-radius:0;padding:14px 0 0;box-shadow:none}
 .block header,.card h3{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 6px}
 .block h2,.card h3{margin:0;font-size:1.05rem;letter-spacing:.01em}
 .block .more{font-size:.8rem;color:var(--a1);font-weight:600}
@@ -185,6 +185,7 @@ main{padding-block:22px 60px;min-height:70vh;outline:none}
 .hpill{padding:8px 16px;font-size:.88rem}
 .hstatus{display:flex;align-items:center;gap:14px;margin:16px 0;color:var(--muted);font-size:.9rem;flex-wrap:wrap}
 .page .rows{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:14px}
+.block .rows{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .page .listbox{background:none;border:0;padding:0}
 .page .sentinel{grid-column:1/-1}
 .hitem{display:flex;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:var(--sh);transition:.15s;animation:in .3s both}

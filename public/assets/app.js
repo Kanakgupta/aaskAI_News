@@ -230,7 +230,7 @@ function fillBlock(id) {
     ul.innerHTML = failed[id === "stocks" ? "stocksus" : id] ? '<li class="empty">Could not load — retrying shortly.</li>' : skeletons(4);
     return;
   }
-  ul.innerHTML = items.map((n, i) => row(n, { img: i === 0, tag: id === "stocks" ? n.g : "" })).join("");
+  ul.innerHTML = items.map((n) => card(n, { tag: id === "stocks" ? n.g : tagLabel(id, n.g) })).join("");
 }
 
 function fillLead() {
